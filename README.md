@@ -2,14 +2,6 @@
 
 # Projects and Mini projects
 
-### Forecasting & Predictive Analytics
-
-| Project | Description |
-|--------|------------|
-| [Currency Predictor](https://github.com/Manoj632004/Forex-Currency-Predictor) | Forecasts forex currency exchange rate trends using ML models |
-| [Demand Forecasting](https://github.com/Manoj632004/Supply-chain-demand-forecasting) | Forecasts WALMART product demand for supply chain planning |
-
-
 ### Computer Vision & Image Processing
 
 | Project | Description |
