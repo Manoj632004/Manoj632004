@@ -6,7 +6,6 @@
 
 | Project | Description |
 |--------|------------|
-| [Forecasting Agent for FinTech](https://github.com/Manoj632004/Forecasting-Agent-for-Fintech) | Agentic System to automate ML pipeline building for forecasting tasks |
 | [Currency Predictor](https://github.com/Manoj632004/Forex-Currency-Predictor) | Forecasts forex currency exchange rate trends using ML models |
 | [Demand Forecasting](https://github.com/Manoj632004/Supply-chain-demand-forecasting) | Forecasts WALMART product demand for supply chain planning |
 
