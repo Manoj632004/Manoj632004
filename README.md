@@ -6,11 +6,10 @@
 
 | Project | Description |
 |--------|------------|
-| [Face Recognition Surveillance](https://github.com/Manoj632004/Face-Recognition-Surveillance-for-Semi-Public-Spaces) | Real-time facial recognition system for security applications |
+| [Object Detection Architecture Blueprint](https://github.com/Manoj632004/Architecture-Blueprint-Object-Detector) | End-to-end object detection for architural blue print images |
 | [OCT Cyst Segmentation](https://github.com/Manoj632004/OCT-Cyst-Segmentation) | Medical image segmentation for retinal disease analysis |
 | [Banana Plant Disease Detection](https://github.com/Manoj632004/Banana_plant_decease_detection) | Detects plant diseases using image classification models |
-| [Object Detection Architecture Blueprint](https://github.com/Manoj632004/Architecture-Blueprint-Object-Detector) | End-to-end object detection for architural blue print images |
-
+| [Face Recognition Surveillance](https://github.com/Manoj632004/Face-Recognition-Surveillance-for-Semi-Public-Spaces) | Real-time facial recognition system for security applications |
 
 ### Intelligent AI Systems
 
