@@ -1,6 +1,5 @@
 <h1 align="left">Hi, I'm Manoj</h1>
 
-# Projects and Mini projects
 
 ### Computer Vision & Image Processing
 
