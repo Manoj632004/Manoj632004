@@ -10,7 +10,7 @@
 | [Banana Plant Disease Detection](https://github.com/Manoj632004/Banana_plant_decease_detection) | Detects plant diseases using image classification models |
 | [Face Recognition Surveillance](https://github.com/Manoj632004/Face-Recognition-Surveillance-for-Semi-Public-Spaces) | Real-time facial recognition system for security applications |
 
-### Intelligent AI Systems
+### AI Systems
 
 | Project | Description |
 |--------|------------|
